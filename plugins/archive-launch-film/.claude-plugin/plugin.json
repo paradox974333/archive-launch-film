@@ -1,0 +1,20 @@
+{
+  "name": "archive-launch-film",
+  "description": "Make a launch film or brand spot from public-domain archive footage (Prelinger Archives, NASA, the Internet Archive) cut on the beat of a free (CC0) score, with one serif word landing on each shot, mono labels, a product reveal, a closing line and an end card, rendered with Remotion at 16:9, 9:16 and 1:1, plus a rights record of every shot.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Manoj L",
+    "email": "manoj@hyperorbs.com"
+  },
+  "homepage": "https://github.com/paradox974333/archive-launch-film",
+  "license": "MIT",
+  "keywords": [
+    "remotion",
+    "launch-video",
+    "archive.org",
+    "prelinger",
+    "brand-film",
+    "sizzle",
+    "public-domain"
+  ]
+}

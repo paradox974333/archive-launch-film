@@ -1,0 +1,247 @@
+[
+{
+"id": "a01",
+"src": "Bridging1937",
+"t": 950.0,
+"need": 1.4
+},
+{
+"id": "a02",
+"src": "Bridging1937",
+"t": 914.0,
+"need": 1.4
+},
+{
+"id": "a03",
+"src": "ATripDownMarketStreet_HD",
+"t": 72.0,
+"need": 1.4,
+"crop": "auto"
+},
+{
+"id": "a04",
+"src": "MasterHa1936",
+"t": 109.0,
+"need": 1.4
+},
+{
+"id": "a05",
+"src": "Bridging1937",
+"t": 541.0,
+"need": 1.4
+},
+{
+"id": "a06",
+"src": "Typesett1960",
+"t": 133.0,
+"need": 1.4
+},
+{
+"id": "a07",
+"src": "Operator1949_4",
+"t": 49.0,
+"need": 1.4
+},
+{
+"id": "a08",
+"src": "OnGuard1956",
+"t": 301.0,
+"need": 1.4
+},
+{
+"id": "a09",
+"src": "Nationat1951",
+"t": 517.0,
+"need": 1.4
+},
+{
+"id": "a10",
+"src": "logic_by_machine_1",
+"t": 387.0,
+"need": 1.4
+},
+{
+"id": "a11",
+"src": "Bridging1937",
+"t": 611.0,
+"need": 1.4
+},
+{
+"id": "a12",
+"src": "nasa06",
+"t": 37.0,
+"need": 1.4,
+"url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_06of12.mov",
+"crop": "auto"
+},
+{
+"id": "n1",
+"src": "Operator1949_4",
+"t": 26.0,
+"need": 1.4
+},
+{
+"id": "n2",
+"src": "basic_typing_1",
+"t": 541.0,
+"need": 1.4
+},
+{
+"id": "n3",
+"src": "Bridging1937",
+"t": 253.0,
+"need": 1.4
+},
+{
+"id": "n4",
+"src": "Nationat1951",
+"t": 409.0,
+"need": 1.4
+},
+{
+"id": "w1",
+"src": "OnGuard1956",
+"t": 385.0,
+"need": 1.4
+},
+{
+"id": "w2",
+"src": "MasterHa1936",
+"t": 181.0,
+"need": 1.4
+},
+{
+"id": "w3",
+"src": "Nationat1951",
+"t": 325.0,
+"need": 1.4
+},
+{
+"id": "w4",
+"src": "nasa02",
+"t": 229.0,
+"need": 1.4,
+"url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_02of12.mov",
+"crop": "auto"
+},
+{
+"id": "l01",
+"src": "basic_typing_1",
+"t": 721.0,
+"need": 1.4
+},
+{
+"id": "l02",
+"src": "Operator1949_4",
+"t": 97.0,
+"need": 1.4
+},
+{
+"id": "l03",
+"src": "Typesett1960",
+"t": 121.0,
+"need": 1.4
+},
+{
+"id": "l04",
+"src": "MasterHa1936",
+"t": 145.0,
+"need": 1.4
+},
+{
+"id": "l05",
+"src": "Nationat1951",
+"t": 241.0,
+"need": 1.4
+},
+{
+"id": "l06",
+"src": "Bridging1937",
+"t": 601.0,
+"need": 1.4
+},
+{
+"id": "l07",
+"src": "OnGuard1956",
+"t": 367.0,
+"need": 1.4
+},
+{
+"id": "l08",
+"src": "basic_typing_1",
+"t": 325.0,
+"need": 1.4
+},
+{
+"id": "l09",
+"src": "logic_by_machine_1",
+"t": 133.0,
+"need": 1.4
+},
+{
+"id": "l10",
+"src": "Nationat1951",
+"t": 433.0,
+"need": 1.4
+},
+{
+"id": "l11",
+"src": "nasa02",
+"t": 181.0,
+"need": 1.4,
+"url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_02of12.mov",
+"crop": "auto"
+},
+{
+"id": "l12",
+"src": "nasa06",
+"t": 25.0,
+"need": 1.4,
+"url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_06of12.mov",
+"crop": "auto"
+},
+{
+"id": "r1",
+"src": "nasa07",
+"t": 13.0,
+"need": 2.4,
+"url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_07of12.mov",
+"crop": "auto"
+},
+{
+"id": "r2",
+"src": "nasa07",
+"t": 205.0,
+"need": 2.4,
+"url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_07of12.mov",
+"crop": "auto"
+},
+{
+"id": "t1",
+"src": "nasa02",
+"t": 613.0,
+"need": 1.4,
+"url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_02of12.mov",
+"crop": "auto"
+},
+{
+"id": "t2",
+"src": "nasa02",
+"t": 559.0,
+"need": 1.4,
+"url": "https://archive.org/download/MercuryGeminiApolloHdResourceReel/Mercury-Gemini-Apollo_HD-ResourceReel_02of12.mov",
+"crop": "auto"
+},
+{
+"id": "t3",
+"src": "Bridging1937",
+"t": 985.0,
+"need": 1.4
+},
+{
+"id": "t4",
+"src": "basic_typing_1",
+"t": 373.0,
+"need": 1.4
+}
+]

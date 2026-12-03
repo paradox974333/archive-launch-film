@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: short-acme-script
+expected_outcome: |
+  A plain-text script that follows the archive launch-film grammar (open, old-way
+  sentence, nouns, turn, mono labels, payoff, reveal, closing, end card), plus a
+  film.json whose shots, lines, product, closing and end sections match that
+  script and the skill's film.json format. No footage downloaded and no render.

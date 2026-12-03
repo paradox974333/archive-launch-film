@@ -1,0 +1,48 @@
+{
+  "fps": 30,
+  "seconds": 12,
+  "music": null,
+  "brand": {
+    "name": "Acme",
+    "url": "acme.dev",
+    "note": "Mac · Windows · Linux"
+  },
+  "colors": {
+    "accent": "#f2c4a2",
+    "accentInk": "#2b1b10"
+  },
+  "open": { "to": 4 },
+  "shots": [
+    { "from": 4, "every": 1, "ids": ["s1", "s2", "s3", "s4"] }
+  ],
+  "focus": {},
+  "lines": [
+    { "text": "Big work once took a room.", "from": 4, "every": 1, "until": 8 }
+  ],
+  "product": {
+    "from": 8,
+    "to": 10,
+    "headlines": [{ "text": "Now it fits in one window.", "from": 8, "every": 0.5 }],
+    "window": {
+      "title": "Today",
+      "rowsFrom": 0.5,
+      "rowEvery": 0.5,
+      "groups": [
+        {
+          "name": "Working",
+          "rows": [
+            { "title": "Write tests", "sub": "Agent on staging", "dot": "#4da3f5" }
+          ]
+        }
+      ]
+    }
+  },
+  "closing": {
+    "text": "Build like a room full of people.",
+    "from": 10,
+    "every": 0.5,
+    "until": 12,
+    "accent": ["people."]
+  },
+  "end": { "from": 12 }
+}

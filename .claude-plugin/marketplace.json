@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "archive-launch-film",
+  "description": "Make a launch film from public-domain archive footage, cut on the beat of a free score, with Remotion.",
+  "owner": {
+    "name": "Manoj L",
+    "email": "manoj@hyperorbs.com"
+  },
+  "plugins": [
+    {
+      "name": "archive-launch-film",
+      "description": "Make a launch film or brand spot from public-domain archive footage (Prelinger, NASA, Internet Archive) cut on the beat of a free (CC0) score. One serif word per shot, mono labels, product reveal, closing line, end card — Remotion at 16:9, 9:16 and 1:1, plus a rights record for every shot.",
+      "author": {
+        "name": "Manoj L",
+        "email": "manoj@hyperorbs.com"
+      },
+      "source": "./plugins/archive-launch-film",
+      "category": "productivity",
+      "homepage": "https://github.com/paradox974333/archive-launch-film",
+      "license": "MIT"
+    }
+  ]
+}

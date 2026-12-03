@@ -1,0 +1,316 @@
+{
+ "fps": 30,
+ "seconds": 69.5,
+ "music": "music.wav",
+ "brand": {
+  "name": "HyperOrbs",
+  "url": "hyperorbs.com",
+  "note": "Mac · Windows · Linux",
+  "mark": "mark.png"
+ },
+ "colors": {
+  "accent": "#f2c4a2",
+  "accentInk": "#2b1b10"
+ },
+ "open": {
+  "to": 16
+ },
+ "shots": [
+  {
+   "from": 16,
+   "every": 4,
+   "ids": [
+    "a01",
+    "a02",
+    "a03",
+    "a04",
+    "a05",
+    "a06",
+    "a07",
+    "a08",
+    "a09",
+    "a10",
+    "a11",
+    "a12"
+   ]
+  },
+  {
+   "from": 64,
+   "every": 4,
+   "ids": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+   ]
+  },
+  {
+   "from": 80,
+   "every": 4,
+   "ids": [
+    "w1",
+    "w2",
+    "w3",
+    "w4"
+   ]
+  },
+  {
+   "from": 96,
+   "every": 4,
+   "ids": [
+    "l01",
+    "l02",
+    "l03",
+    "l04",
+    "l05",
+    "l06",
+    "l07",
+    "l08",
+    "l09",
+    "l10",
+    "l11",
+    "l12"
+   ],
+   "labels": [
+    [
+     "fix-login",
+     "claude-code · build-server"
+    ],
+    [
+     "migrate-db",
+     "codex · gpu-box"
+    ],
+    [
+     "docs-pass",
+     "gemini · this-mac"
+    ],
+    [
+     "write-tests",
+     "opencode · staging"
+    ],
+    [
+     "fill-checkout-form",
+     "cursor · browser"
+    ],
+    [
+     "refactor-api",
+     "qwen-code · pi-cluster"
+    ],
+    [
+     "review-pr-412",
+     "copilot · laptop"
+    ],
+    [
+     "nightly-report",
+     "goose · data-box"
+    ],
+    [
+     "ship-ios-build",
+     "antigravity · mac-mini"
+    ],
+    [
+     "tidy-logs",
+     "pi · home-lab"
+    ],
+    [
+     "monday-invoices",
+     "ai-teammate · every-week"
+    ],
+    [
+     "ship-release",
+     "operator · 11 sessions"
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "from": 144,
+   "to": 152,
+   "label": [
+    "ship-release",
+    "done"
+   ]
+  },
+  {
+   "id": "r2",
+   "from": 152,
+   "to": 160
+  },
+  {
+   "from": 160,
+   "every": 4,
+   "ids": [
+    "t1",
+    "t2",
+    "t3",
+    "t4"
+   ]
+  }
+ ],
+ "focus": {
+  "a01": 0.45,
+  "a04": 0.45,
+  "a05": 0.55,
+  "a06": 0.65,
+  "a07": 0.6,
+  "a09": 0.55,
+  "a10": 0.7,
+  "a11": 0.4,
+  "a12": 0.45,
+  "n1": 0.55,
+  "n2": 0.55,
+  "n3": 0.45,
+  "w1": 0.35,
+  "w3": 0.6,
+  "l02": 0.65,
+  "l04": 0.62,
+  "l07": 0.65,
+  "l08": 0.6,
+  "l09": 0.4,
+  "l10": 0.4,
+  "l11": 0.4,
+  "l12": 0.6,
+  "r1": 0.55,
+  "r2": 0.45,
+  "t2": 0.6,
+  "t3": 0.4,
+  "t4": 0.75
+ },
+ "lines": [
+  {
+   "text": "Big things used to take a room full of people.",
+   "from": 16,
+   "every": 4,
+   "until": 64
+  },
+  {
+   "words": [
+    "Operators.",
+    "Typists.",
+    "Builders.",
+    "Machines."
+   ],
+   "from": 64,
+   "every": 4,
+   "one": true
+  },
+  {
+   "text": "All working at once.",
+   "from": 80,
+   "every": 4,
+   "until": 96
+  },
+  {
+   "text": "Now the whole room",
+   "from": 160,
+   "every": 4,
+   "until": 176
+  }
+ ],
+ "product": {
+  "from": 176,
+  "to": 208,
+  "headlines": [
+   {
+    "text": "Now the whole room fits in one window.",
+    "shown": 4,
+    "beats": [
+     0,
+     0,
+     0,
+     0,
+     176,
+     180,
+     184,
+     188
+    ]
+   },
+   {
+    "text": "Every agent. Every machine.",
+    "beats": [
+     192,
+     192,
+     200,
+     200
+    ]
+   }
+  ],
+  "window": {
+   "title": "Sessions",
+   "rowsFrom": 1,
+   "rowEvery": 2,
+   "groups": [
+    {
+     "name": "Needs you",
+     "rows": [
+      {
+       "icon": "icons/codex.svg",
+       "title": "Migrate db",
+       "sub": "Codex on gpu-box · Approve the schema change",
+       "dot": "#f5b83d"
+      }
+     ]
+    },
+    {
+     "name": "Working",
+     "rows": [
+      {
+       "icon": "icons/claude.svg",
+       "title": "Fix login",
+       "sub": "Claude Code on build-server · Editing auth.ts",
+       "dot": "#4da3f5"
+      },
+      {
+       "icon": "icons/gemini.svg",
+       "title": "Docs pass",
+       "sub": "Gemini on this Mac · Reading 12 files",
+       "dot": "#4da3f5"
+      },
+      {
+       "icon": "icons/opencode.svg",
+       "title": "Write tests",
+       "sub": "OpenCode on staging · 38 passing",
+       "dot": "#4da3f5"
+      },
+      {
+       "icon": "icons/qwen.svg",
+       "title": "Refactor API",
+       "sub": "Qwen Code on pi-cluster · Planning",
+       "dot": "#4da3f5"
+      },
+      {
+       "icon": "icons/copilot.svg",
+       "title": "Review PR 412",
+       "sub": "GitHub Copilot on laptop · 2 comments",
+       "dot": "#4da3f5"
+      }
+     ]
+    },
+    {
+     "name": "Done",
+     "rows": [
+      {
+       "icon": "mark",
+       "title": "Ship release",
+       "sub": "Operator · 11 sessions finished",
+       "dot": "#3ccf8e"
+      }
+     ]
+    }
+   ]
+  },
+  "image": null
+ },
+ "closing": {
+  "text": "Build like a room full of people.",
+  "from": 208,
+  "every": 2,
+  "until": 224,
+  "accent": [
+   "people."
+  ]
+ },
+ "end": {
+  "from": 224
+ }
+}
